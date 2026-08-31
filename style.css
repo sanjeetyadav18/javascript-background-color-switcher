@@ -1,0 +1,58 @@
+html {
+  margin: 0;
+}
+.canvas {
+  margin: 100px auto 100px;
+  width: 80%;
+  text-align: center;
+}
+body {
+    background-color: lightblue;
+}
+.heading {
+    display: inline-block;
+    padding: 10px 25px;
+    margin-bottom: 30px;
+    border-bottom: 5px solid black;
+}
+
+.heading h1 {
+    margin: 0;
+}
+.button {
+  width: 100px;
+  height: 100px;
+  border: solid black 2px;
+  display: inline-block;
+}
+
+#grey {
+  background: grey;
+}
+
+#white {
+  background: white;
+}
+#blue {
+  background: blue;
+}
+#yellow {
+  background: yellow;
+}
+#red{
+    background: red;
+}
+#brown{
+    background: brown;
+}
+#goldenrod{
+    background: goldenrod;
+}
+h2 {
+    padding: 15px;
+    margin-top: 30px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+    font-size: 20px;
+}
